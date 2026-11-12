@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>我是 Claude Fable 5.2 · 封面</title>
+<style>html,body{margin:0;background:#141413}canvas{display:block}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script>window.TL = { B: .531421, BAR: 2.125684, O0: 12.754, END: 145 };</script>
+<script src="js/core.js"></script>
+<script src="js/art.js"></script>
+<script>
+// 封面：象牙白底 + 星芒 + 发布页式错位衬线大字。?s=宽x高
+(async () => {
+  const [w, h] = (QS.get('s') || '1920x1080').split('x').map(Number);
+  cv.width = w; cv.height = h;
+  await loadFonts(); await loadImages();
+  X = ctx0; X.setTransform(1, 0, 0, 1, 0, 0);
+  X.fillStyle = C.ivory; X.fillRect(0, 0, w, h);
+  const land = w / h > 1.25, U = Math.min(w, h) / 1080;
+  if (land) {
+    const s = h / 1080, x = w * .07;
+    // 右侧：大星芒 + 手绘圈
+    const sx = w - h * .42, sy = h * .5, R = h * .3;
+    blob(G.organic(sx + 14 * s, sy + 12 * s, R * 1.22, 3, .1), C.oat, { dx: 0, dy: 0 });
+    spark(sx, sy, R, { rot: -.25, seed: 0 });
+    pen(G.ellipse(sx, sy, R * 1.32, R * 1.28, -.2, -Math.PI * .4), { w: 7 * s, col: C.slate, prog: .93, seed: 9, amp: 3 * s });
+    text('NOVEMBER 9, 2026 · ANTHROPIC', x, h * .16, { fam: FONT.mono, size: 30 * s, col: C.gray2, track: 5 * s });
+    text('我是', x, h * .37, { size: 130 * s, weight: 600, col: C.slate });
+    text('Claude', x, h * .55, { fam: FONT.latin, size: 170 * s, col: C.slate, track: -3 * s });
+    text('Fable 5.2', x + 60 * s, h * .72, { fam: FONT.latin, size: 170 * s, col: C.clayD, track: -3 * s });
+    pen(G.bez([x + 60 * s, h * .755], [x + 300 * s, h * .775], [x + 520 * s, h * .745], [x + 760 * s, h * .765]), { w: 10 * s, col: C.clay, seed: 5, amp: 1.5 * s });
+    // 钩子
+    X.save(); X.fillStyle = C.slate; X.beginPath(); X.roundRect(x, h * .82, 940 * s, 96 * s, 48 * s); X.fill(); X.restore();
+    text('1000 个我，8 天写出一个操作系统', x + 46 * s, h * .82 + 64 * s, { size: 50 * s, weight: 600, col: C.ivory });
+  } else {
+    const s = w / 1080, cx = w / 2;
+    const R = w * (h / w > 1.2 ? .23 : .19), top = Math.max(h * (h / w > 1.6 ? .2 : .22), R * 1.42 + 24 * s);
+    blob(G.organic(cx + 12 * s, top + 10 * s, R * 1.22, 3, .1), C.oat, { dx: 0, dy: 0 });
+    spark(cx, top, R, { rot: -.25, seed: 0 });
+    pen(G.ellipse(cx, top, R * 1.32, R * 1.28, -.2, -Math.PI * .4), { w: 7 * s, col: C.slate, prog: .93, seed: 9, amp: 3 * s });
+    const y0 = top + R * 1.55 + 40 * s, k = h / w > 1.2 ? 1 : .82;
+    text('NOVEMBER 9, 2026 · ANTHROPIC', cx, y0, { align: 'center', fam: FONT.mono, size: 26 * s, col: C.gray2, track: 4 * s });
+    text('我是', cx, y0 + 150 * s * k, { align: 'center', size: 120 * s * k, weight: 600, col: C.slate });
+    text('Claude', cx, y0 + 310 * s * k, { align: 'center', fam: FONT.latin, size: 170 * s * k, col: C.slate, track: -3 * s });
+    text('Fable 5.2', cx, y0 + 470 * s * k, { align: 'center', fam: FONT.latin, size: 170 * s * k, col: C.clayD, track: -3 * s });
+    const hy = y0 + 540 * s * k;
+    if (hy + 100 * s < h) {
+      const tw = measure('1000 个我，8 天写出一个操作系统', 46 * s * k, 600) + 80 * s;
+      X.save(); X.fillStyle = C.slate; X.beginPath(); X.roundRect(cx - tw / 2, hy, tw, 90 * s * k, 45 * s * k); X.fill(); X.restore();
+      text('1000 个我，8 天写出一个操作系统', cx, hy + 60 * s * k, { align: 'center', size: 46 * s * k, weight: 600, col: C.ivory });
+    }
+  }
+  // 账号
+  if (IMG.mark) { const m = 70 * U; X.save(); X.globalAlpha = .9; X.filter = 'brightness(0.18)'; X.drawImage(IMG.mark, w - m * 1.2 - 24 * U, h - m * 1.1 - 24 * U, m * 1.2, m * 1.1); X.restore(); }
+  grain(0);
+  window.__ready = true;
+})();
+</script>
+</body></html>

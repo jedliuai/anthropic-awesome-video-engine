@@ -1,0 +1,10 @@
+node_modules/
+output.mp4
+bgm.wav
+logs/
+covers/
+audio/
+img/mark.png
+img/watermark.png
+fonts/SitkaVF*.ttf
+fonts/CascadiaMono.ttf
