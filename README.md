@@ -1,18 +1,5 @@
 <div align="center">
 
-# 🔥 AI 会员代充 · AI Subscription Top-up
-## 👉 [**aishopvip.com**](https://aishopvip.com) 👈
-
-[![Visit aishopvip.com](https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E8%AE%BF%E9%97%AE%20Visit%20Now-aishopvip.com-D97757?style=for-the-badge&labelColor=141413)](https://aishopvip.com)
-
-**本项目作者的服务 / A service run by the author of this project**
-
-</div>
-
----
-
-<div align="center">
-
 # Anthropic-style Awesome Video Engine
 
 **Hand-drawn, flat-illustration motion graphics — written in plain Canvas 2D, rendered to 60 fps MP4.**
@@ -103,13 +90,6 @@ examples/         the video's script (Chinese) with fact-check notes
 Unofficial fan project. Not affiliated with, endorsed by or sponsored by Anthropic. "Claude", "Fable", "Mythos" and "Anthropic" belong to their owners; the visual style is merely *inspired by* anthropic.com. Facts in the example video come from Anthropic's public launch post of 2026-11-09.
 
 非官方粉丝项目，与 Anthropic 无任何隶属或合作关系；视觉风格仅为致敬。
-
----
-
-<div align="center">
-
-### 💬 Need an AI subscription top-up? / 需要 AI 会员代充？
-## [**→ aishopvip.com ←**](https://aishopvip.com)
 
 Made by **jedliuai** · MIT License
 
