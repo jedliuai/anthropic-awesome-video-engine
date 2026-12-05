@@ -94,3 +94,9 @@ Unofficial fan project. Not affiliated with, endorsed by or sponsored by Anthrop
 Made by **jedliuai** · MIT License
 
 </div>
+
+---
+
+<!-- jedliuai-footer -->
+由 [Jed杰德](https://jedliuai.com/) 维护 · 用 AI 重构工作、生活与创作。<br />
+更多我用 AI 做的工具和教程：[jedliuai.com](https://jedliuai.com/)
